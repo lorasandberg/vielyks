@@ -1,0 +1,13 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "allowUnreachableCode": true,
+    "paths": {
+      "@/*": ["./*"],
+      "@vielyks/db": ["../../packages/db/index.ts"]
+    },
+    "types": ["react-native-reanimated"]
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts", "../../packages/db/database.ts", "../../packages/db/schema.ts"]
+}

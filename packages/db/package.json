@@ -1,0 +1,6 @@
+{
+  "name": "@vielyks/db",
+  "dependencies": {
+    "drizzle-orm": "^0.30.10"
+  }
+}
